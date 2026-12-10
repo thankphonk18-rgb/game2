@@ -2,6 +2,14 @@
   "version": 1,
   "games": [
     {
+      "name": "deadtrigger",
+      "filename": "deadtrigger.zip",
+      "driveId": "1lfydUy8vBQ-Er8m0v9J2E4Lk5k_fYGis",
+      "downloadUrl": "https://drive.google.com/file/d/1lfydUy8vBQ-Er8m0v9J2E4Lk5k_fYGis/view?usp=sharing",
+      "size": "171MB",
+      "genre": "Arkos"
+    },
+    {
       "name": "youtube",
       "filename": "youtube.zip",
       "driveId": "1rDJrzBwPQHA_Xmgs1jcDG70TONznS_cf",
